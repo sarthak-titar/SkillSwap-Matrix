@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: aliceblue;
+  color: black;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: navy;
+  margin-top: 30px;
+}
+
+a {
+  color: blue;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.main {
+  background-color: white;
+  min-height: 400px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: 1px solid lightgray;
+}
+
+.navbar {
+  background-color: rgb(134, 127, 231);
+}
+
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 22px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-links a.active {
+  font-weight: bold;
+  color: rgb(65, 65, 106);
+}
+
+.nav-links .link-button {
+  margin-left: 15px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.nav-links .link-button:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: rgb(134, 127, 231);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.form-page {
+  max-width: 350px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 7px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  border: 1px solid gray;
+  font-size: 14px;
+}
+
+button, .btn {
+  background-color: rgb(134, 127, 231);;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .btn:hover {
+  background-color: navy;
+}
+
+.btn-danger {
+  background-color: red;
+}
+
+.btn-danger:hover {
+  background-color: darkred;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: navy;
+  color: white;
+}
+
+th, td {
+  border: 1px solid lightgray;
+  padding: 8px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background-color: aliceblue;
+}
+
+.error, .field-error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+.muted {
+  padding-left: 1rem;
+  color: rgb(69, 55, 55);
+}
