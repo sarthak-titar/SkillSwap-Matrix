@@ -78,7 +78,7 @@ Open `http://localhost:5173` in your browser.
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | `admin@shivam.com` | `12345678` |
+| Admin | `admin@sarthak.com` | `12345678` |
 
 New registrations are assigned the `student` role. Change demo credentials before deploying this application anywhere public.
 
